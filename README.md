@@ -1,4 +1,6 @@
-# 🏥 Insurance Claim Settlement Agent
+# Kirti Goel_The_Big_Code_2026
+
+## 🏥 Insurance Claim Settlement Agent
 
 An AI-powered system that evaluates medical insurance claims against policy documents — producing **transparent, auditable decisions** with exact policy citations, rule-by-rule reasoning, and line-item reconciliation.
 
